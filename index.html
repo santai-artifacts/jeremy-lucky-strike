@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Snake Game</title>
+    <title>🐍 Snake</title>
     <style>
         * {
             margin: 0;
@@ -158,7 +158,7 @@
 </head>
 <body>
     <div class="container">
-        <h1>🐍 Snake Game</h1>
+        <h1>🐍 Snake</h1>
 
         <div class="score-board">
             <div class="score-item">
@@ -188,7 +188,7 @@
 
         <div class="instructions">
             <strong>How to Play:</strong><br>
-            Eat the red food to grow and earn points. Don't hit the walls or yourself!
+            Eat the pink food to grow and earn points. Don't hit the walls or yourself!
         </div>
     </div>
 
@@ -292,7 +292,7 @@
             }
 
             // Draw food
-            ctx.fillStyle = '#ff6b6b';
+            ctx.fillStyle = '#ff69b4';
             ctx.beginPath();
             ctx.arc(
                 food.x * gridSize + gridSize / 2,
@@ -310,7 +310,7 @@
                     ctx.fillStyle = '#51cf66';
                 } else {
                     // Body
-                    ctx.fillStyle = '#40c057';
+                    ctx.fillStyle = '#FFED4E';
                 }
 
                 ctx.fillRect(
@@ -320,7 +320,7 @@
                     gridSize - 2
                 );
 
-                // Add shine effect to head
+                // Draw head details
                 if (index === 0) {
                     ctx.fillStyle = 'rgba(255, 255, 255, 0.2)';
                     ctx.fillRect(
